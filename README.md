@@ -272,17 +272,7 @@ The model learns style-specific patterns:
 | Top-K (k=10) | Medium | Medium | Controlled variety |
 | Top-P (p=0.95) | High | Medium | Creative exploration |
 
-## Future Improvements
 
-- Multi-model ensemble for hybrid style generation
-- Real-time note-by-note generation with Streamlit audio
-- REST API server (FastAPI/Flask) for remote generation
-- Transfer learning from pre-trained music models (Google Magenta)
-- Attention mechanisms for long-term structure
-- Conditional generation on chord progressions
-- Sheet music rendering with LilyPond or MuseScore
-- WAV audio synthesis via FluidSynth soundfonts
-- TensorBoard integration for advanced training monitoring
 
 ## Troubleshooting
 
@@ -295,38 +285,3 @@ The model learns style-specific patterns:
 | MIDI files not generating | Check `outputs/generated_music/` directory exists |
 | Music sounds random | Train with more epochs or lower temperature |
 | Slow training | Reduce `SYNTHETIC_NUM_FILES` in `config.py` or use GPU |
-
-## License
-
-MIT License - see below for details.
-
-```
-MIT License
-
-Copyright (c) 2026 Berat Celik
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-## Author
-
-**Berat Celik** - CodeAlpha AI Internship
-
-- GitHub: [@BerattCelikk](https://github.com/BerattCelikk)
-- Project: [CodeAlpha_Task3_Music_Generation_AI](https://github.com/BerattCelikk/CodeAlpha_Task3_Music_Generation_AI)
