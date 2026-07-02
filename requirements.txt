@@ -1,0 +1,26 @@
+# Core ML
+keras>=3.15.0
+jax>=0.10.0
+jaxlib>=0.10.0
+
+# MIDI processing
+music21>=8.0.0
+
+# Data manipulation
+numpy>=1.24.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.6.0
+librosa>=0.10.0
+
+# Web interface
+streamlit>=1.20.0
+
+# Audio/MIDI utilities
+midi2audio>=0.2.0
+pydub>=0.25.1
+
+# Development
+jupyter>=1.0.0

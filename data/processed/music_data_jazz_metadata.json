@@ -1,0 +1,13 @@
+{
+  "stats": {
+    "total_files": 15,
+    "processed_files": 15,
+    "skipped_files": 0,
+    "total_sequences": 5787,
+    "total_notes": 289350
+  },
+  "config": {
+    "seq_length": 50,
+    "vocab_size": 128
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "classical": {
+    "total_sequences": 2342,
+    "unique_pitches": 17,
+    "pitch_mean": 64.78821520068318,
+    "pitch_std": 8.409638109058964,
+    "pitch_min": 43,
+    "pitch_max": 79,
+    "duration_mean": 0.1893988400697708,
+    "velocity_mean": 0.6292892694473267
+  },
+  "jazz": {
+    "total_sequences": 5787,
+    "unique_pitches": 17,
+    "pitch_mean": 70.54415068256436,
+    "pitch_std": 5.368235162935451,
+    "pitch_min": 60,
+    "pitch_max": 84,
+    "duration_mean": 0.10878398269414902,
+    "velocity_mean": 0.6961802840232849
+  },
+  "pop": {
+    "total_sequences": 4887,
+    "unique_pitches": 15,
+    "pitch_mean": 66.6513198281154,
+    "pitch_std": 6.136031264436964,
+    "pitch_min": 55,
+    "pitch_max": 79,
+    "duration_mean": 0.22975121438503265,
+    "velocity_mean": 0.5790584087371826
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "vocab_size": 128,
+  "seq_length": 50,
+  "embedding_dim": 128,
+  "lstm_units": 128,
+  "num_lstm_layers": 1,
+  "dropout_rate": 0.3,
+  "learning_rate": 0.001
+}
